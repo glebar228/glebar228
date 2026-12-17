@@ -1,11 +1,14 @@
 <div align="center">
 
-<!-- Шапка с анимацией текста -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Привет%2C+я+glebar228+👋;Frontend-разработчик+💻;HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript" alt="Typing SVG" />
+<h1>Привет, я glebar228 👋</h1>
 
-**Создаю адаптивные сайты, интернет-магазины и интерактивные веб-приложения.**
+<p><strong>Frontend-разработчик • HTML • CSS • JavaScript</strong></p>
 
-[[https://img.shields.io/badge/GitHub-glebar228-181717?style=for-the-badge&logo=github]](https://github.com/glebar228)
+<p>Создаю адаптивные сайты, интернет-магазины и интерактивные веб-приложения.</p>
+
+<a href="https://github.com/glebar228">
+  <img src="https://img.shields.io/badge/GitHub-glebar228-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
 </div>
 
@@ -14,14 +17,14 @@
 ### 👨‍💻 О себе
 
 - 🔨 Делаю упор на **чистый фронтенд**: вёрстка многостраничных сайтов, стилизация и логика на JavaScript.
-- 🛍️ Люблю собирать реальные интерфейсы — от каталогов и карточек товаров до корзин и страниц со скидками.
+- 🛍️ Собираю реальные интерфейсы — от каталогов и карточек товаров до корзин и страниц со скидками.
 - 🌱 Постоянно прокачиваюсь в JavaScript и современной веб-разработке.
 
 ---
 
 ### 🛠️ Стек технологий
 
-<p align="left">
+<p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
