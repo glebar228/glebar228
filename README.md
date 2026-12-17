@@ -49,7 +49,7 @@
 ### 📊 Статистика GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=glebar228&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=ru" alt="Статистика GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=glebar228&show_icons=true&theme=tokyonight&hide_border=true&locale=ru" alt="Статистика GitHub" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=glebar228&layout=compact&theme=tokyonight&hide_border=true&locale=ru" alt="Топ языков" />
 </div>
 
